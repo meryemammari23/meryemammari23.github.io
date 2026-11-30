@@ -126,6 +126,4 @@ export const certifications = [
     name: { en: 'First aid training', fr: 'Formation en secourisme' }, url: null },
   { image: '03-beyond-engineering.webp', date: { en: 'EHEI Oujda', fr: 'EHEI Oujda' }, issuer: 'Club Beyond Engineering',
     name: { en: "Thank-you certificate · conference \"From engineering student to the professional world\"", fr: "Certificat de remerciement · conférence « De l'élève ingénieur au monde professionnel »" }, url: null },
-  { image: '04-ehei-leaders-ouled-maamar.webp', date: { en: '2023/2024', fr: '2023/2024' }, issuer: 'Groupe scolaire Ouled Mâamar',
-    name: { en: 'Certificate of appreciation · EHEI Leaders educational and solidarity activities', fr: 'Certificat de remerciement · activités éducatives et solidaires d’EHEI Leaders' }, url: null },
 ];
