@@ -1,4 +1,4 @@
-import { Download, FileText, Github, Linkedin, Mail, MapPin } from 'lucide-react';
+import { Download, FileText, Github, Linkedin, Mail } from 'lucide-react';
 import { useLang } from '../i18n';
 import { profile } from '../data/profile';
 import { Reveal } from './Section';
@@ -12,7 +12,6 @@ export default function Contact() {
     { icon: Mail, label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
     { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/meryem-ammari', href: profile.linkedin },
     { icon: Github, label: 'GitHub', value: 'github.com/meryemammari23', href: profile.github },
-    { icon: MapPin, label: t.contact.location, value: pick(profile.location) },
   ];
 
   return (

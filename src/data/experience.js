@@ -91,6 +91,18 @@ export const activities = [
     },
   },
   {
+    id: 'esiai-competition',
+    short: { en: 'Competition', fr: 'Compétition' },
+    kind: 'event',
+    when: { en: '2026', fr: '2026' },
+    title: { en: 'ESIAI Innovation & IT Competition: 3rd place', fr: 'ESIAI Innovation & IT Competition : 3e place' },
+    text: { en: 'SIR, Intelligent Recruitment System (PFA), ranked 3rd out of more than 9 teams', fr: 'SIR, Système Intelligent de Recrutement (PFA), classé 3e sur plus de 9 équipes' },
+    points: {
+      en: ['Competition organised by the BDE of ESIAIP Oujda', 'SIR: all-in-one recruitment platform with AI to identify the best candidates for each offer', 'Built with Angular, FastAPI and AI modules', 'Team of 5 students'],
+      fr: ["Compétition organisée par le BDE de l'ESIAIP Oujda", "SIR : plateforme de recrutement tout-en-un, avec de l'IA pour repérer les meilleurs candidats pour chaque offre", "Développé avec Angular, FastAPI et des modules d'IA", 'Équipe de 5 élèves ingénieurs'],
+    },
+  },
+  {
     id: 'medays',
     short: { en: 'Forum', fr: 'Forum' },
     kind: 'event',

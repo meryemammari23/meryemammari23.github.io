@@ -9,8 +9,9 @@ const STAGES = ['ingest', 'OCR', 'parse', 'normalize', 'store'];
 
 export default function Hero() {
   const { t, lang, pick } = useLang();
-  // Un bouton par version disponible (EN / FR), la langue du site en premier.
-  const cvs = [lang, lang === 'en' ? 'fr' : 'en'].filter((l) => cv[l]);
+  // Un seul bouton : il télécharge le CV de la langue choisie (sinon l'autre version).
+  const cvLang = cv[lang] ? lang : (lang === 'en' ? 'fr' : 'en');
+  const cvUrl = cv[cvLang];
 
   return (
     <header id="home" className="pb-[72px] pt-14">
@@ -26,16 +27,10 @@ export default function Hero() {
           <p className="mt-6 max-w-[56ch] text-muted">{t.hero.lede}</p>
           <div className="no-print mt-8 flex flex-wrap gap-3">
             <Button href="#projects">{t.hero.projects}<ArrowRight size={17} className="transition-transform group-hover:translate-x-0.5" /></Button>
-            {cvs.length > 0 && (
-              <div className="inline-flex overflow-hidden rounded-[10px] border border-night bg-night text-white" role="group" aria-label={t.hero.cv}>
-                <span className="inline-flex items-center gap-2 px-4 py-3 text-[15px] font-semibold"><Download size={17} />{t.hero.cv}</span>
-                {cvs.map((l) => (
-                  <a key={l} href={cv[l]} download={`CV_Meryem_AMMARI_${l.toUpperCase()}.pdf`}
-                    className="inline-flex items-center border-l border-white/20 px-3.5 font-mono text-sm font-semibold transition-colors hover:bg-accent">
-                    {l.toUpperCase()}
-                  </a>
-                ))}
-              </div>
+            {cvUrl && (
+              <Button variant="dark" href={cvUrl} download={`CV_Meryem_AMMARI_${cvLang.toUpperCase()}.pdf`}>
+                <Download size={17} />{t.hero.cv}
+              </Button>
             )}
             <Button variant="outline" href="#contact">{t.hero.contact}</Button>
           </div>
