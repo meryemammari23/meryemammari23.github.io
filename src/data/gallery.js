@@ -14,4 +14,6 @@ export const gallery = [
   { file: '10-intervention-forum.webp', tag: 'Forum', caption: { en: 'Speaking at a round table', fr: 'Intervention lors d’une table ronde' } },
   { file: '11-aura-tresoriere.webp', tag: 'Club Aura', caption: { en: 'Treasurer, Aura Club', fr: 'Trésorière, club Aura' } },
   { file: '12-bde-rh.webp', tag: 'BDE EHEI', caption: { en: 'HR Manager, BDE EHEI', fr: 'Responsable RH, BDE EHEI' } },
+  { file: '13-esiai-competition-sir-3e-place.webp', tag: 'Competition', caption: { en: 'SIR team, 3rd place at the ESIAI Innovation & IT Competition', fr: "Équipe SIR, 3e place à l'ESIAI Innovation & IT Competition" } },
+  { file: '14-esiai-competition-interview.webp', tag: 'Competition', caption: { en: 'Interview with Deroua24 at the ESIAI Innovation & IT Competition', fr: "Interview avec Deroua24 lors de l'ESIAI Innovation & IT Competition" } },
 ];

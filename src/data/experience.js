@@ -94,7 +94,7 @@ export const activities = [
     id: 'esiai-competition',
     short: { en: 'Competition', fr: 'Compétition' },
     kind: 'event',
-    when: { en: '2026', fr: '2026' },
+    when: { en: 'May 2026', fr: 'Mai 2026' },
     title: { en: 'ESIAI Innovation & IT Competition: 3rd place', fr: 'ESIAI Innovation & IT Competition : 3e place' },
     text: { en: 'SIR, Intelligent Recruitment System (PFA), ranked 3rd out of more than 9 teams', fr: 'SIR, Système Intelligent de Recrutement (PFA), classé 3e sur plus de 9 équipes' },
     points: {
